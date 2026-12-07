@@ -24,10 +24,10 @@ Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation
 Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,8,ERIFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,STAPIN
 Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,9,ERIFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,CIROCC
 Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,10,ENCFAR,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,NA
-Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,11,ERIFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,STPU
-Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,12,ASCFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,ESCCAL
-Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,13,OENELA,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,ESCAL
-Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,14,EPICAN,2025-12-02,A,11.43,3.175,2.54,0.028575,0.0006412827396,0.0001319375108,2.8575,6.409765406,0.1318745135,,,,PERARB
+Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,11,ERIFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,ESCCAL
+Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,12,ASCFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,PERARB
+Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,13,OENELA,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,
+Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,14,EPICAN,2025-12-02,A,11.43,3.175,2.54,0.028575,0.0006412827396,0.0001319375108,2.8575,6.409765406,0.1318745135,,,,
 Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P1,P1-B,,15,OENELA,2025-12-02,A,6.35,11.43,12.7,0.12065,0.01143225032,0.001306706212,12.065,114.2679166,1.306082287,,,,
 Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P2,P2-A,,1,ISOACR,2025-12-02,A,11.43,4.445,3.81,0.041275,0.001337984975,0.0002752770288,4.1275,13.37346116,0.2751455898,,,,
 Condors Hope,2026-05-18,"A. Yuelapwan, B.Delira, S.Cusser",Planted,No Irrigation,,P2,P2-A,,2,ERIFAS,2025-12-02,D,0,0,0,0,0,0,0,0,0,,,,
@@ -720,7 +720,7 @@ Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded
 Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,14,ENCFAR,2025-11-04,D,,,,0,0,0,0,0,0,,,,
 Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,,ATRCAN,2026-06-19,D,,,,0,0,0,0,0,0,,,,
 Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,15,ENCFAR,2025-11-04,D,,,,0,0,0,0,0,0,,,,
-Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,,STPU,2026-06-19,D,,,,0,0,0,0,0,0,,,,
+Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,,STICER,2026-06-19,D,,,,0,0,0,0,0,0,,,,
 Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,16,ERIFAS,2025-11-04,A,7.5,5,7,0.06,0.00282735,0.00038169225,6,28.26,0.38151,,,,
 Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,17,DATWRI,2025-11-04,D,,,,0,0,0,0,0,0,,,,
 Homegrown,2026-10-07,"A. Yuelapwan, B.Delira, S.Cusser",Tarped,Irrigation,Weeded,P1,P1-A,,,OENELA,2026-06-19,D,,,,0,0,0,0,0,0,,,,
@@ -1014,7 +1014,7 @@ Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irri
 Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-A,A,,ASCERO,2026-06-26,D,,,,0,0,0,0,0,0,,,,
 Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-A,,9,HESWHI,2026-04-25,D,,,,0,0,0,0,0,0,,,,
 Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-A,R,,STICER,2026-06-26,A,9.652,10.16,10.16,0.1016,0.00810708056,0.001408491748,10.16,81.032096,1.407819223,,,,
-Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-A,A,,ESCAL,2026-06-26,A,5.08,3.81,3.81,0.0381,0.001140058204,0.0001042469222,3.81,11.3951385,0.1041971464,,,,
+Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-A,A,,ESCCAL,2026-06-26,A,5.08,3.81,3.81,0.0381,0.001140058204,0.0001042469222,3.81,11.3951385,0.1041971464,,,,
 Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-A,,10,ATRCAN,2026-04-25,A,80.01,60.96,61.595,0.612775,0.2949029724,0.4247133628,61.2775,2947.621625,424.5105712,,,,
 Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-B,,1,ENCFAR,2026-04-25,D,,,,0,0,0,0,0,0,,,,
 Riverside Ranch,2026-10-06,"A. Yuelapwan, B.Delira, S.Cusser",Sheet Mulched,Irrigation,,P1T,P1T-B,A,,SENFLA,2026-06-26,D,,,,0,0,0,0,0,0,,,,

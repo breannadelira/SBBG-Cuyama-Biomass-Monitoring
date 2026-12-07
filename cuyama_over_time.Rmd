@@ -39,25 +39,144 @@ This code aims to synthesize and visualize data collected on Biomass (kg/m2) and
 In this analysis, we explore the relationship between different weed suprression and irrigation treatments, plant mortality, and plant growth OVER TIME.
 
 
-#read data in
+Read data in
 ```{r}
 cuyama_data <- read.csv(here("Raw Data/CombinedBiomassData_Oct26.csv")) %>% 
   clean_names() %>% 
   filter(species_id != "EMPTY") %>% 
   rename(width1_cm = width1_cm_widest_diameter, # changing column names to be less annoying
          width2_cm = width2_cm_perpendicular_to_w1_measurement) %>% 
-  mutate(width1_m = width1_cm/100,  #making a width column in meters instead of cm
+  mutate(date = as.Date(date),   #make sure its read as a date not character
+         width1_m = width1_cm/100,  #making a width column in meters instead of cm
          width2_m = width2_cm/100,
          height2_m = height_cm) %>% 
   mutate(mort_status = case_when(mortality_status == "A" ~ 1,
-                                 mortality_status == "D" ~ 0)
+                                 mortality_status == "D" ~ 0))
+```
+
+Grouping Data
+```{r}
+biomass_time_site <- cuyama_data %>% 
+  group_by(date, site) %>% 
+  summarise(biomass_sum = sum(biomass_kg_m2),
+            mean_biomass = mean(biomass_kg_m2, na.rm = TRUE),
+            sd = sd(biomass_kg_m2, na.rm = TRUE), 
+            n = n(),
+            se = sd/sqrt(n),
+            .groups = "drop")
+
+mortality_time_site <- cuyama_data %>%
+  group_by(date, site) %>%
+  summarise(alive_plants = sum(mort_status, na.rm = TRUE),
+            total_plants = n(),
+            alive_prop = alive_plants/total_plants,
+            alive_pct = alive_prop * 100,
+            .groups = "drop")
+
+height_species <- cuyama_data %>% 
+  group_by(date, species_id) %>% 
+  summarise(total_height = sum(height_cm, na.rm = TRUE),
+            avg_height = mean(height_cm, na.rm = TRUE),
+            sd = sd(height_cm, na.rm = TRUE),
+            n = n(),
+            se = sd / sqrt(n),
+            .groups = "drop")
+            
 ```
 
 
+Plotting
+```{r}
+#mean biomass over time, by site
+ggplot(biomass_time_site,
+       aes(x = date,
+           y = mean_biomass,
+           color = site,
+           group = site)) +
+  geom_line(linewwidth = 1.0) +
+  geom_point(size = 3) +
+  geom_errorbar(aes(ymin = mean_biomass - se,
+                    ymax = mean_biomass + se),
+                width = 2.0) +
+  theme_bw() +
+  labs(x = "Monitoring Date",
+       y = "Mean Biomass (kg/m2)",
+       color = "Site")
 
+#total biomass over time, by site
+ggplot(biomass_time_site,
+       aes(x = date,
+           y = biomass_sum,
+           color = site,
+           group = site)) +
+  geom_line(linewwidth = 1.0) +
+  geom_point(size = 3) +
+  scale_color_manual(values = c("Condors Hope" = "#C2D6D4", "Homegrown" = "#254e2b", "Riverside Ranch" = "#745")) +
+  scale_x_date(date_labels = "%B %Y") +
+  theme_bw()+
+  labs(x = "Monitoring Date",
+       y = "Total Biomass (kg/m2)",
+       color = "Site")
 
+#total alive plants over time, by site
+ggplot(mortality_time_site,
+       aes(x = date,
+           y = alive_plants,
+           color = site,
+           group = site)) +
+  geom_line(linewidthe = 1.0) +
+  geom_point(size = 3) +
+  theme_bw() +
+  labs(x = "Monitoring Date",
+       y = "Total Plants Alive")
 
+#proportion of plants alive, by site
+ggplot(mortality_time_site,
+       aes(x = date,
+           y = alive_prop,
+           color = site,
+           group = site)) +
+  geom_line(linewidth = 1.0) +
+  geom_point(size = 3) +
+  theme_bw() +
+  labs(x = "Monitoring Date",
+       y = "Proportion of Plants Alive",
+       title = "Proportion of Plants Alive Over Time")
 
+#average height over time
+ggplot(height_species, aes(x = reorder(species_id, +avg_height),
+                           y = avg_height)) +
+  geom_line(linewidth = 0.5) +
+  scale_x_discrete(labels = c("SALMEL" = "Black Sage",
+                              "ASCERO" = "Desert Milkweed",
+                              "LEPSQU" = "Scale Broom",
+                              "ASCFAS" = "Narrowleaf Milkweed",
+                              "DATWRI" = "Sacred Datura",
+                              "EPICAN" = "California Fuchsia",
+                              "ENCFAR" = "Brittlebush",
+                              "ERILIN" = "Interior Goldenbush",
+                              "SALAPI" = "White Sage",
+                              "ISOACR" = "Alkali Goldenbush",
+                              "SENFLA" = "Threadleaf Ragwort",
+                              "SALLEU" = "Black Sage",
+                              "ERIFAS" = "California Buckwheat",
+                              "HESWHI" = "Chapparal Yucca",
+                              "OENELA" = "Tall Evening Primrose",
+                              "ATRCAN" = "Fourwing Saltbush",
+                              "LONSUB" = "Southern Honeysuckle",
+                              "STICER" = "Nodding Needlegrass",
+                              "PENGRI" = "Large-Flowered Beardtongue",
+                              "PERARB" = "Bladderpod",
+                              "CIROCC" = "Cobweb Thistle",
+                              "CORFIL" = "California Aster",
+                              "STAPIN" = "Prince’s Plume",
+                              "ESCCAL" = "California Poppy")) +
+  theme_bw() +
+  coord_flip() +
+  labs(x = "Species",
+       y = "Average Height (cm)",
+       title = "Species Average Height Over Time")
+```
 
 
 
